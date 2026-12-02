@@ -1,0 +1,227 @@
+{
+  "sitios": [
+    {
+      "titulo": "Edificio Gral. Eugenio Garzón",
+      "lugar": "Amaro F. Ramos 289",
+      "grupo": "detencion",
+      "tipo": "Detención y tortura",
+      "imagen": "imagen1.jpg",
+      "resumen": "La Jefatura de Policía, la Seccional 1.ª y el Batallón de Infantería N.º 9 funcionaron aquí. En distintos momentos entre 1968 y 1985, fueron centros de detención y tortura.",
+      "datos": [
+        {
+          "etiqueta": "1969",
+          "texto": "Un operativo comandado por la Jefatura detuvo al profesor Aníbal Alves y a decenas de mujeres, hombres y niños que asistían a una conferencia sobre Antonio Machado. Tras varios días en la Jefatura, los hombres fueron llevados al cuartel de Salto."
+        },
+        {
+          "etiqueta": "1972",
+          "texto": "En la oleada represiva contra el MLN, todas las dependencias policiales y militares del edificio fueron lugares de detención y tortura para decenas de militantes del 26 de Marzo."
+        },
+        {
+          "etiqueta": "1974",
+          "texto": "Al día siguiente de la aparición de los cuerpos de los Fusilados de Soca, quienes vivían en Artigas liberados bajo régimen de vigilancia fueron recluidos de nuevo."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Regimiento Guayabos de Caballería Mecanizada N.º 10",
+      "lugar": "El Pedregal · Telmo García Da Rosa s/n",
+      "grupo": "detencion",
+      "tipo": "Detención y tortura",
+      "imagen": "imagen2.jpg",
+      "resumen": "A fines de 1969 el Batallón de Infantería N.º 9 pasó a ser Regimiento de Caballería N.º 10 y en 1973 se trasladó a El Pedregal. Según testimonios, el cuartel se usó para detener y torturar incluso antes de ser inaugurado.",
+      "datos": [
+        {
+          "etiqueta": "1972",
+          "texto": "El Regimiento ya operaba también en Bella Unión, donde en 1973 se oficializó como Destacamento."
+        },
+        {
+          "etiqueta": "1976",
+          "texto": "Entre setiembre y diciembre realizó operativos contra el Partido Comunista en Bella Unión, Tomás Gomensoro y la ciudad de Artigas, con allanamientos, vigilancia, detenciones e interrogatorios. Fueron detenidas alrededor de 20 personas."
+        },
+        {
+          "etiqueta": "Dic. 1976",
+          "texto": "Dante Porta y Saúl Facio fueron detenidos y asesinados bajo tortura."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Local Chiflero",
+      "lugar": "Local de Exposiciones y Remates de la Asociación Agropecuaria · Ruta 30, zona suroeste de la ciudad",
+      "grupo": "detencion",
+      "tipo": "Lugar clandestino de detención y tortura",
+      "imagen": "imagen3.jpg",
+      "resumen": "A pocos kilómetros del centro de la ciudad, un local de exposiciones y remates fue, según testimonios, un lugar clandestino de detención y tortura.",
+      "datos": [
+        {
+          "etiqueta": "Enero 1972",
+          "texto": "Camilo Ferreira recuerda que una noche sacaron a varios detenidos de Artigas, entre ellos Rubén Sutil, y los llevaron a los galpones de la Agropecuaria."
+        },
+        {
+          "etiqueta": "Oct. 1972",
+          "texto": "Onito Ayala fue conducido directamente allí y estuvo un mes, como único preso. Lo torturaron con caballete, colgadas, plantones con bolsas de 30 y 50 kilos al hombro y «submarino» en el tajamar."
+        },
+        {
+          "etiqueta": "",
+          "texto": "Según testimonios, la caballería del Regimiento N.º 10 también usaba estas instalaciones. El vínculo entre la Asociación Agropecuaria y el Ejército sigue en investigación."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Ex Hogar Femenino del Consejo del Niño",
+      "lugar": "Presidente Tomás Berreta 400, esq. Lavalleja",
+      "grupo": "detencion",
+      "tipo": "Lugar de reclusión",
+      "imagen": "imagen4.jpg",
+      "resumen": "En 1972, durante casi un año, tres adolescentes detenidas en Bella Unión fueron recluidas aquí por derivación de la Justicia Civil.",
+      "datos": [
+        {
+          "etiqueta": "",
+          "texto": "El Hogar Femenino funcionaba junto a la Casa Cuna, donde fueron internadas dos hijas de una presa política y un desaparecido (Delcia Machado y Eduardo Gallo)."
+        },
+        {
+          "etiqueta": "",
+          "texto": "Según testimonios de un juicio reciente en Bella Unión, el hermano mayor de las niñas fue internado en el Hogar de Varones, que funcionaba al lado."
+        },
+        {
+          "etiqueta": "",
+          "texto": "Dos de aquellas ex presas adolescentes dieron su testimonio a la Red Nacional de Sitios de Memoria."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Local sindical de AEBU",
+      "lugar": "Presidente Berreta 536",
+      "grupo": "resistencia",
+      "tipo": "Resistencia",
+      "imagen": "imagen5.jpg",
+      "resumen": "Un sindicato que fue refugio: lugar de resistencia tanto para las actividades del sindicato bancario como para todas las personas que lo solicitaron.",
+      "datos": [
+        {
+          "etiqueta": "1969",
+          "texto": "Año de la militarización de los bancarios y de la detención masiva de mujeres, hombres y niños en la ciudad."
+        },
+        {
+          "etiqueta": "Hoy",
+          "texto": "AEBU participa activamente de la Comisión pro Sitio de Memoria, que sesiona en su Sala Avelino Cordero."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Parroquia Sagrado Corazón de Jesús y Casa Parroquial",
+      "lugar": "General Eugenio Garzón",
+      "grupo": "resistencia",
+      "tipo": "Resistencia",
+      "imagen": "imagen6.jpg",
+      "resumen": "En 1969, la Parroquia le dijo que no a la Policía.",
+      "datos": [
+        {
+          "etiqueta": "1969",
+          "texto": "Tras la detención de mujeres y niños en la conferencia sobre Antonio Machado, el Jefe de Policía Ariel Riani fue a la Casa Parroquial a pedir la Casa de Ejercicios Espirituales para alojarlos."
+        },
+        {
+          "etiqueta": "",
+          "texto": "Miembros del Consejo Parroquial, Rosalino Ignacio da Silva Paiva y Carlos Rubén Monge Corrales, y el cura párroco Juan José Rodríguez se negaron: «Esta es la casa de Dios, no es una cárcel»."
+        },
+        {
+          "etiqueta": "",
+          "texto": "El hecho quedó documentado en la carta del profesor Aníbal Alves publicada en Marcha."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Ex casa de la Familia Ayala Favale",
+      "lugar": "General Garzón 212",
+      "grupo": "resistencia",
+      "tipo": "Resistencia",
+      "imagen": "imagen7.jpg",
+      "resumen": "La casa y el comercio de Leonardo «Pocholo» Ayala y Carmela «Nenena» Favale fueron, antes y durante la dictadura, un refugio y un punto de encuentro para quienes resistían.",
+      "datos": [
+        {
+          "etiqueta": "",
+          "texto": "Brindaron apoyo moral y material a muchos artiguenses. Fueron un hogar abierto a perseguidos políticos y un lugar donde circulaba información sobre presos y desaparecidos."
+        },
+        {
+          "etiqueta": "",
+          "texto": "La familia pagó un precio: vigilancia militar frente al negocio, que ahuyentó a la clientela y terminó en quiebra, un violento allanamiento y la detención y tortura de uno de los hijos."
+        },
+        {
+          "etiqueta": "1980",
+          "texto": "Según Susana Betancourt, allí se coordinaban apagones y cacerolazos, y se celebró el triunfo del «No» en el plebiscito."
+        }
+      ],
+      "enlaces": [
+        {
+          "texto": "Testimonio de Eugenio Ayala",
+          "url": "https://drive.google.com/file/d/14QX4U_XRlA9ioizTsCQTKFrIiGFM-31Z/view?usp=sharing"
+        },
+        {
+          "texto": "Testimonio de Susana Betancourt",
+          "url": "https://drive.google.com/file/d/1hTZoglNyGZYa-p7BTOjrX0YJRAYdjoWc/view?usp=sharing"
+        }
+      ]
+    },
+    {
+      "titulo": "Placa a Héctor Daniel Brum Cornelius",
+      "lugar": "Plaza Batlle y Ordóñez",
+      "grupo": "resistencia",
+      "tipo": "Homenaje",
+      "imagen": "imagen8.jpg",
+      "resumen": "Daniel Brum es una de las víctimas artiguenses de los Fusilados de Soca. Esta placa lo recuerda en el corazón de la ciudad.",
+      "datos": [
+        {
+          "etiqueta": "",
+          "texto": "La placa fue colocada por la Comisión por la Memoria de los Fusilados de Soca y la Junta de Canelones, y recuerda a Daniel Brum y a María de los Ángeles Corbo."
+        },
+        {
+          "etiqueta": "20 dic. 2024",
+          "texto": "A 50 años del fusilamiento, hubo una concentración frente a las placas, con ofrenda floral y discursos del diputado Nicolás Lorenzo y de una representante de la Junta Departamental. Ese día también se proyectó el documental «La vieja canción»."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Placa a María de los Ángeles (Marisa) Corbo",
+      "lugar": "Plaza Batlle y Ordóñez",
+      "grupo": "resistencia",
+      "tipo": "Homenaje",
+      "imagen": "imagen9.jpg",
+      "resumen": "Marisa Corbo es, junto a Daniel Brum, una de las víctimas artiguenses de los Fusilados de Soca.",
+      "datos": [
+        {
+          "etiqueta": "",
+          "texto": "Una misma placa, colocada por la Comisión por la Memoria de los Fusilados de Soca y la Junta de Canelones, los recuerda a ambos."
+        },
+        {
+          "etiqueta": "",
+          "texto": "Ya instalada en la Plaza Batlle y Ordóñez, se integra al Circuito como punto de homenaje."
+        }
+      ],
+      "enlaces": []
+    },
+    {
+      "titulo": "Señalización general del Circuito",
+      "lugar": "Plaza Artigas · Avda. Carlos Lecueder, Amaro Ferreira Ramos, Gral. Eugenio Garzón y Eduardo María Castro",
+      "grupo": "resistencia",
+      "tipo": "Punto de partida",
+      "imagen": "imagen10.jpg",
+      "resumen": "Aquí empieza el Circuito: en 1969, esta plaza fue escenario de una masiva y arbitraria represión policial contra artiguenses de todas las edades.",
+      "datos": [
+        {
+          "etiqueta": "1969",
+          "texto": "Asistían a una conferencia de literatura sobre Antonio Machado, dictada por el profesor Aníbal Alves. Las decenas de personas detenidas incluían niños."
+        },
+        {
+          "etiqueta": "",
+          "texto": "Se la identifica como el lugar y el momento de inicio de la represión en la ciudad."
+        }
+      ],
+      "enlaces": []
+    }
+  ]
+}
