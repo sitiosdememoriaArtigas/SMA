@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://sitiosdememoriaartigas.github.io/</loc></url>
-  <url><loc>https://sitiosdememoriaartigas.github.io/sitios.html</loc></url>
-  <url><loc>https://sitiosdememoriaartigas.github.io/recorrido.html</loc></url>
-  <url><loc>https://sitiosdememoriaartigas.github.io/noticias.html</loc></url>
-  <url><loc>https://sitiosdememoriaartigas.github.io/fotos.html</loc></url>
+  <url><loc>https://sitiosdememoriaartigas.github.io/SMA/</loc></url>
+  <url><loc>https://sitiosdememoriaartigas.github.io/SMA/sitios.html</loc></url>
+  <url><loc>https://sitiosdememoriaartigas.github.io/SMA/recorrido.html</loc></url>
+  <url><loc>https://sitiosdememoriaartigas.github.io/SMA/noticias.html</loc></url>
+  <url><loc>https://sitiosdememoriaartigas.github.io/SMA/articulos.html</loc></url>
+  <url><loc>https://sitiosdememoriaartigas.github.io/SMA/multimedia.html</loc></url>
 </urlset>

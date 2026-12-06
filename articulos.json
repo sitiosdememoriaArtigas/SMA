@@ -1,13 +1,14 @@
 {
   "articulos": [
     {
-      "titulo": "Presentamos el Circuito de Memoria Ciudad de Artigas",
-      "fecha": "2026-12-02",
-      "etiqueta": "Circuito",
-      "resumen": "Un recorrido de diez señales por la ciudad, con folleto digital y mapa interactivo.",
+      "titulo": "Artículo de ejemplo",
+      "autor": "Nombre de quien escribe",
+      "fecha": "2026-12-06",
+      "etiqueta": "Opinión",
+      "resumen": "Un texto de integrantes del grupo sobre memoria, derechos humanos o los sitios.",
       "imagen": "",
       "publicado": true,
-      "cuerpo": "El **Circuito de Memoria Ciudad de Artigas** es un recorrido de diez señales por la ciudad. Marca los lugares donde, entre 1968 y 1985, el Estado detuvo y torturó a personas por motivos políticos, ideológicos o gremiales, y también los lugares donde otras personas resistieron y donde hoy se las recuerda.\n\n## Para conocerlo\n\n- Recorré el [folleto digital](https://sitiosdememoriaartigas.github.io/SitiosArtigas/) y conocé cada sitio.\n- Seguí el recorrido en el [mapa interactivo](https://sitiosdememoriaartigas.github.io/SitiosdeMemoriaMapaInteractivo/), desde tu celular.\n\n> Recordar es una forma de justicia y la mejor garantía del Nunca Más.\n\n*Este es un artículo de ejemplo: podés editarlo o borrarlo desde el panel.*"
+      "cuerpo": "Acá va el texto del artículo. Podés usar **negritas**, *cursivas*, subtítulos, listas y citas.\n\n## Un subtítulo\n\nOtro párrafo del artículo.\n\n> Una cita destacada.\n\n*Artículo de ejemplo: podés editarlo o borrarlo desde el panel.*"
     }
   ]
 }

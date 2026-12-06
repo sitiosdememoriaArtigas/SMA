@@ -1,0 +1,13 @@
+{
+  "noticias": [
+    {
+      "titulo": "Presentamos el Circuito de Memoria Ciudad de Artigas",
+      "fecha": "2026-12-02",
+      "etiqueta": "Circuito",
+      "resumen": "Un recorrido de diez señales por la ciudad, con folleto digital y mapa interactivo.",
+      "imagen": "",
+      "publicado": true,
+      "cuerpo": "El **Circuito de Memoria Ciudad de Artigas** es un recorrido de diez señales por la ciudad.\n\n## Para conocerlo\n\n- Recorré el [folleto digital](https://sitiosdememoriaartigas.github.io/SitiosArtigas/).\n- Seguí el recorrido en el [mapa interactivo](https://sitiosdememoriaartigas.github.io/SitiosdeMemoriaMapaInteractivo/).\n\n> Recordar es una forma de justicia y la mejor garantía del Nunca Más.\n\n*Noticia de ejemplo: podés editarla o borrarla desde el panel.*"
+    }
+  ]
+}
