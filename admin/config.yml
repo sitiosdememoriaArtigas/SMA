@@ -1,0 +1,164 @@
+# Panel de edición (Sveltia CMS) · repositorio sitiosdememoriaArtigas/SMA
+backend:
+  name: github
+  repo: sitiosdememoriaArtigas/SMA
+  branch: main
+
+locale: es
+site_url: https://sitiosdememoriaartigas.github.io/SMA/
+display_url: https://sitiosdememoriaartigas.github.io/SMA/
+logo_url: logo1.png
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: textos
+    label: "Portada y textos"
+    files:
+      - name: sitio
+        label: "Inicio, redes y contacto"
+        file: sitio.json
+        format: json
+        fields:
+          - { name: titulo, label: "Título de la portada", widget: string }
+          - { name: bajada, label: "Frase bajo el título", widget: text }
+          - { name: quienes_somos, label: "Quiénes somos", widget: markdown, buttons: [bold, italic, link, bulleted-list, numbered-list], editor_components: [], modes: [rich_text] }
+          - { name: folleto_url, label: "Enlace al folleto digital", widget: string }
+          - { name: mapa_url, label: "Enlace al mapa interactivo", widget: string }
+          - { name: instagram_usuario, label: "Usuario de Instagram (ej. @prositiosartigas)", widget: string }
+          - { name: instagram_url, label: "Enlace de Instagram", widget: string }
+          - { name: facebook_url, label: "Enlace de Facebook", widget: string, required: false }
+          - { name: email, label: "Correo de contacto (opcional)", widget: string, required: false }
+
+  - name: sitios
+    label: "Los diez sitios"
+    files:
+      - name: sitios
+        label: "Fichas de los sitios"
+        file: sitios.json
+        format: json
+        fields:
+          - name: sitios
+            label: "Sitios (el orden es el número del sitio)"
+            widget: list
+            summary: "{{fields.titulo}}"
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Nombre del sitio", widget: string }
+              - { name: lugar, label: "Dirección", widget: string }
+              - { name: grupo, label: "Grupo", widget: select, options: [{ label: "Detención y tortura (gris)", value: detencion }, { label: "Resistencia y memoria (azul)", value: resistencia }] }
+              - { name: tipo, label: "Etiqueta que se muestra", widget: string }
+              - { name: imagen, label: "Foto", widget: image, required: false }
+              - { name: resumen, label: "Resumen", widget: text }
+              - name: datos
+                label: "Datos de la ficha"
+                widget: list
+                required: false
+                summary: "{{fields.etiqueta}}"
+                fields:
+                  - { name: etiqueta, label: "Etiqueta (ej. un año)", widget: string, required: false }
+                  - { name: texto, label: "Texto", widget: text }
+              - name: enlaces
+                label: "Enlaces (videos, documentos)"
+                widget: list
+                required: false
+                summary: "{{fields.texto}}"
+                fields:
+                  - { name: texto, label: "Texto del enlace", widget: string }
+                  - { name: url, label: "Dirección (URL)", widget: string }
+
+  - name: noticias
+    label: "Noticias"
+    files:
+      - name: noticias
+        label: "Noticias"
+        file: noticias.json
+        format: json
+        fields:
+          - name: noticias
+            label: "Noticias"
+            widget: list
+            summary: "{{fields.fecha}} · {{fields.titulo}}"
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título", widget: string }
+              - { name: fecha, label: "Fecha", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { name: etiqueta, label: "Categoría (ej. Actividad, Circuito)", widget: string, required: false }
+              - { name: resumen, label: "Resumen corto", widget: text }
+              - { name: imagen, label: "Imagen principal", widget: image, required: false }
+              - { name: publicado, label: "Publicado (desmarcá para ocultarla)", widget: boolean, default: true }
+              - { name: cuerpo, label: "Texto de la noticia", widget: markdown, buttons: [bold, italic, heading-two, link, bulleted-list, numbered-list, quote], editor_components: [image], modes: [rich_text] }
+
+  - name: articulos
+    label: "Artículos"
+    files:
+      - name: articulos
+        label: "Artículos de integrantes"
+        file: articulos.json
+        format: json
+        fields:
+          - name: articulos
+            label: "Artículos"
+            widget: list
+            summary: "{{fields.fecha}} · {{fields.titulo}}"
+            collapsed: true
+            fields:
+              - { name: titulo, label: "Título", widget: string }
+              - { name: autor, label: "Autoría (nombre de quien escribe)", widget: string, required: false }
+              - { name: fecha, label: "Fecha", widget: datetime, date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { name: etiqueta, label: "Categoría (ej. Opinión, Historia)", widget: string, required: false }
+              - { name: resumen, label: "Resumen corto", widget: text }
+              - { name: imagen, label: "Imagen principal", widget: image, required: false }
+              - { name: publicado, label: "Publicado (desmarcá para ocultarlo)", widget: boolean, default: true }
+              - { name: cuerpo, label: "Texto del artículo", widget: markdown, buttons: [bold, italic, heading-two, link, bulleted-list, numbered-list, quote], editor_components: [image], modes: [rich_text] }
+
+  - name: multimedia
+    label: "Multimedia"
+    files:
+      - name: galeria
+        label: "Fotos (carrusel)"
+        file: galeria.json
+        format: json
+        fields:
+          - name: fotos
+            label: "Fotos"
+            widget: list
+            summary: "{{fields.pie}}"
+            fields:
+              - { name: imagen, label: "Foto", widget: image }
+              - { name: pie, label: "Pie de foto", widget: string, required: false }
+              - { name: fecha, label: "Fecha (opcional)", widget: string, required: false }
+      - name: videos
+        label: "Videos"
+        file: videos.json
+        format: json
+        fields:
+          - name: videos
+            label: "Videos"
+            widget: list
+            summary: "{{fields.titulo}}"
+            fields:
+              - { name: titulo, label: "Título", widget: string }
+              - { name: url, label: "Enlace de YouTube", widget: string, hint: "Pegá el enlace completo de YouTube" }
+              - { name: descripcion, label: "Descripción breve", widget: text, required: false }
+
+  - name: instagram
+    label: "Instagram"
+    files:
+      - name: instagram
+        label: "Instagram"
+        file: instagram.json
+        format: json
+        fields:
+          - { name: titulo, label: "Título de la sección", widget: string }
+          - name: publicaciones
+            label: "Publicaciones destacadas"
+            widget: list
+            required: false
+            summary: "{{fields.texto}}"
+            fields:
+              - { name: imagen, label: "Imagen de la publicación", widget: image }
+              - { name: texto, label: "Texto corto", widget: text }
+              - { name: enlace, label: "Enlace a la publicación en Instagram", widget: string }
+          - { name: widget_codigo, label: "Código de un widget de Instagram (opcional, avanzado)", widget: text, required: false }
