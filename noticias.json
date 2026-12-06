@@ -1,13 +1,13 @@
 {
   "noticias": [
     {
-      "titulo": "Presentamos el Circuito de Memoria Ciudad de Artigas",
-      "fecha": "2026-12-02",
-      "etiqueta": "Circuito",
-      "resumen": "Un recorrido de diez señales por la ciudad, con folleto digital y mapa interactivo.",
-      "imagen": "",
+      "titulo": "Artigas está presente en el IV Congreso Nacional de Educación",
+      "fecha": "2026-12-06",
+      "etiqueta": "",
+      "resumen": "Luis Corujo, delegado electo en la asamblea territorial organizada por el Grupo Pro Sitios de Memoria de Artigas, participa este fin de semana en el Plenario Nacional del Congreso, que se realiza en Montevideo y cierra hoy con una declaración final.",
+      "imagen": "/img/uploads/943680200_17967228054252617_6132918844772951490_n.jfif",
       "publicado": true,
-      "cuerpo": "El **Circuito de Memoria Ciudad de Artigas** es un recorrido de diez señales por la ciudad.\n\n## Para conocerlo\n\n- Recorré el [folleto digital](https://sitiosdememoriaartigas.github.io/SitiosArtigas/).\n- Seguí el recorrido en el [mapa interactivo](https://sitiosdememoriaartigas.github.io/SitiosdeMemoriaMapaInteractivo/).\n\n> Recordar es una forma de justicia y la mejor garantía del Nunca Más.\n\n*Noticia de ejemplo: podés editarla o borrarla desde el panel.*"
+      "cuerpo": "Este sábado 5 y domingo 6 de diciembre se celebra en el Centro de Conferencias de la Intendencia de Montevideo el Plenario Nacional del IV Congreso Nacional de Educación (\"Misiones Sociopedagógicas\"). Allí participa Luis Corujo, quien fue electo delegado en la asamblea territorial que organizó el Grupo Pro Sitios de Memoria de Artigas, y que de ese modo está representado en la instancia más importante del proceso.\n\nEl Plenario es la etapa final de un camino de participación que se desarrolló en todo el país. Entre julio y octubre se realizaron 388 asambleas territoriales, con más de 11.000 participantes. Sus aportes fueron sistematizados a partir de un documento de síntesis elaborado por docentes de la Universidad de la República.\n\nEn el Plenario se reúnen 487 delegados territoriales y 208 representantes sectoriales de la COCNE, que votarán propuestas y elaborarán recomendaciones para una Estrategia Nacional de Educación. Entre los ejes de discusión figuran la educación como derecho, la educación y la participación, las trayectorias educativas a lo largo de la vida y la virtualidad y la inteligencia artificial.\n\nDesde el Grupo Pro Sitios de Memoria de Artigas destacan la importancia de que la educación se piense desde los territorios y de que un departamento de frontera, con una identidad e historia propias, tenga voz en esa discusión. Corujo lleva al Plenario los aportes y las inquietudes de quienes participaron en la asamblea artiguense.\n\nEl cierre del Plenario y la lectura de la declaración final están previstos para hoy, domingo, a las 16:00."
     }
   ]
 }
