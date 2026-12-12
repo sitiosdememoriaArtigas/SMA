@@ -7,8 +7,8 @@
       "etiqueta": "Opinión",
       "resumen": "Un texto de integrantes del grupo sobre memoria, derechos humanos o los sitios.",
       "imagen": "",
-      "publicado": true,
-      "cuerpo": "Acá va el texto del artículo. Podés usar **negritas**, *cursivas*, subtítulos, listas y citas.\n\n## Un subtítulo\n\nOtro párrafo del artículo.\n\n> Una cita destacada.\n\n*Artículo de ejemplo: podés editarlo o borrarlo desde el panel.*"
+      "publicado": false,
+      "cuerpo": "Acá va el texto del artículo. Podés usar **negritas**, _cursivas_, subtítulos, listas y citas.\n\n## Un subtítulo\n\nOtro párrafo del artículo.\n\n> Una cita destacada.\n\n_Artículo de ejemplo: podés editarlo o borrarlo desde el panel._"
     }
   ]
 }
