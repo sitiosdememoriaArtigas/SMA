@@ -1,14 +1,14 @@
 {
   "articulos": [
     {
-      "titulo": "Artículo de ejemplo",
-      "autor": "Nombre de quien escribe",
+      "titulo": "-",
+      "autor": "-",
       "fecha": "2026-12-06",
-      "etiqueta": "Opinión",
-      "resumen": "Un texto de integrantes del grupo sobre memoria, derechos humanos o los sitios.",
+      "etiqueta": "-",
+      "resumen": "-",
       "imagen": "",
       "publicado": false,
-      "cuerpo": "Acá va el texto del artículo. Podés usar **negritas**, _cursivas_, subtítulos, listas y citas.\n\n## Un subtítulo\n\nOtro párrafo del artículo.\n\n> Una cita destacada.\n\n_Artículo de ejemplo: podés editarlo o borrarlo desde el panel._"
+      "cuerpo": "-"
     }
   ]
 }
