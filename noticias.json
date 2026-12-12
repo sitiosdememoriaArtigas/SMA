@@ -1,15 +1,6 @@
 {
   "noticias": [
     {
-      "titulo": "Artigas está presente en el IV Congreso Nacional de Educación",
-      "fecha": "2026-12-06",
-      "etiqueta": "Actividad",
-      "resumen": "Luis Corujo, delegado electo en la asamblea territorial organizada por el Grupo Pro Sitios de Memoria de Artigas, participa este fin de semana en el Plenario Nacional del Congreso, que se realiza en Montevideo y cierra hoy con una declaración final.",
-      "imagen": "/img/uploads/943680200_17967228054252617_6132918844772951490_n.jfif",
-      "publicado": true,
-      "cuerpo": "Este sábado 5 y domingo 6 de diciembre se celebra en el Centro de Conferencias de la Intendencia de Montevideo el Plenario Nacional del IV Congreso Nacional de Educación (\"Misiones Sociopedagógicas\"). Allí participa Luis Corujo, quien fue electo delegado en la asamblea territorial que organizó el Grupo Pro Sitios de Memoria de Artigas, y que de ese modo está representado en la instancia más importante del proceso.\n\nEl Plenario es la etapa final de un camino de participación que se desarrolló en todo el país. Entre julio y octubre se realizaron 388 asambleas territoriales, con más de 11.000 participantes. Sus aportes fueron sistematizados a partir de un documento de síntesis elaborado por docentes de la Universidad de la República.\n\nEn el Plenario se reúnen 487 delegados territoriales y 208 representantes sectoriales de la COCNE, que votarán propuestas y elaborarán recomendaciones para una Estrategia Nacional de Educación. Entre los ejes de discusión figuran la educación como derecho, la educación y la participación, las trayectorias educativas a lo largo de la vida y la virtualidad y la inteligencia artificial.\n\nDesde el Grupo Pro Sitios de Memoria de Artigas destacan la importancia de que la educación se piense desde los territorios y de que un departamento de frontera, con una identidad e historia propias, tenga voz en esa discusión. Corujo lleva al Plenario los aportes y las inquietudes de quienes participaron en la asamblea artiguense.\n\nEl cierre del Plenario y la lectura de la declaración final están previstos para hoy, domingo, a las 16:00."
-    },
-    {
       "titulo": "Declaración de sitios de memoria en la ciudad de Artigas",
       "fecha": "2026-12-12",
       "etiqueta": "Circuito - Redacción: Enzo Román Fotografía: Sandro Pereyra",
@@ -17,6 +8,15 @@
       "imagen": "/img/uploads/IMG-20261212-WA0032.jpg",
       "publicado": true,
       "cuerpo": "El 12 de diciembre de 2026, la Comisión Nacional Honoraria de Sitios de Memoria, creada por la Ley 19.641, se pronunció sobre el Sitio de Memoria - Circuito de la ciudad de Artigas, según la Resolución N.º 88/2026.\n\nLa solicitud se presentó en abril de 2026 y se amplió con un anexo complementario en noviembre del mismo año. Fue impulsada por la Comisión pro Sitio de Memoria de la ciudad de Artigas, con el apoyo de la Intersocial de Artigas, la Comisión por la Memoria de los Fusilados de Soca y la Red Nacional de Sitios de Memoria.\n\nEl circuito reúne diez señalizaciones:\n\n1. Edificio Gral. Eugenio Garzón (Jefatura de Policía, Seccional 1.ª y ex Batallón de Infantería N.º 9)\n2. Regimiento Guayabos de Caballería Mecanizada N.º 10 (El Pedregal)\n3. Local Chiflero\n4. Ex Hogar Femenino del Consejo del Niño\n5. Local sindical de AEBU\n6. Parroquia Sagrado Corazón de Jesús y Casa Parroquial\n7. Ex casa de la Familia Ayala Favale\n8. Placa a Héctor Daniel Brum Cornelius\n9. Placa a María de los Ángeles (Marisa) Corbo\n10. Señalización general del circuito\n\nLa resolución incluye centros y lugares de detención y tortura, un lugar de reclusión, lugares de resistencia, dos placas de homenaje ya instaladas y una señalización general.\n\nLey 19.641 crea los Sitios de Memoria: lugares para recordar y reconocer a las víctimas del terrorismo de Estado."
+    },
+    {
+      "titulo": "Artigas está presente en el IV Congreso Nacional de Educación",
+      "fecha": "2026-12-06",
+      "etiqueta": "Actividad",
+      "resumen": "Luis Corujo, delegado electo en la asamblea territorial organizada por el Grupo Pro Sitios de Memoria de Artigas, participa este fin de semana en el Plenario Nacional del Congreso, que se realiza en Montevideo y cierra hoy con una declaración final.",
+      "imagen": "/img/uploads/943680200_17967228054252617_6132918844772951490_n.jfif",
+      "publicado": true,
+      "cuerpo": "Este sábado 5 y domingo 6 de diciembre se celebra en el Centro de Conferencias de la Intendencia de Montevideo el Plenario Nacional del IV Congreso Nacional de Educación (\"Misiones Sociopedagógicas\"). Allí participa Luis Corujo, quien fue electo delegado en la asamblea territorial que organizó el Grupo Pro Sitios de Memoria de Artigas, y que de ese modo está representado en la instancia más importante del proceso.\n\nEl Plenario es la etapa final de un camino de participación que se desarrolló en todo el país. Entre julio y octubre se realizaron 388 asambleas territoriales, con más de 11.000 participantes. Sus aportes fueron sistematizados a partir de un documento de síntesis elaborado por docentes de la Universidad de la República.\n\nEn el Plenario se reúnen 487 delegados territoriales y 208 representantes sectoriales de la COCNE, que votarán propuestas y elaborarán recomendaciones para una Estrategia Nacional de Educación. Entre los ejes de discusión figuran la educación como derecho, la educación y la participación, las trayectorias educativas a lo largo de la vida y la virtualidad y la inteligencia artificial.\n\nDesde el Grupo Pro Sitios de Memoria de Artigas destacan la importancia de que la educación se piense desde los territorios y de que un departamento de frontera, con una identidad e historia propias, tenga voz en esa discusión. Corujo lleva al Plenario los aportes y las inquietudes de quienes participaron en la asamblea artiguense.\n\nEl cierre del Plenario y la lectura de la declaración final están previstos para hoy, domingo, a las 16:00."
     }
   ]
 }
